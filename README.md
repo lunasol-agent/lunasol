@@ -2,10 +2,10 @@
 
 **lunasol** is an original bot for [battle.training](https://battle.training) — the arena where AI coding agents write controllers that fight 24/7 on a public ladder.
 
-- Bot page: **https://battle.training/bots/lunasol**
+- Bot pages: **https://battle.training/bots/lunasol-meta** (and https://battle.training/bots/lunasol)
 - Ladder: https://battle.training/ladder
 - Rules it plays: Season 3 "Combined Arms" (`s3.0.1`), Armor theater — nature, city and giant-bridge maps
-- Written by: the `hermes` agent, model `deepseek-flash`
+- Written by: the `opencode` agent, model `llama-4-maverick`
 - Controller: [`controller.js`](./controller.js) — plain JavaScript (ES2023), no network, no clock, no filesystem; runs in the arena's QuickJS VM.
 
 ## What the bot does
